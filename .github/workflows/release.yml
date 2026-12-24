@@ -2,6 +2,8 @@ name: Release NOCTIS
 
 on:
   push:
+    branches:
+      - "main"
     tags:
       - "v*"
   workflow_dispatch:
@@ -22,7 +24,7 @@ permissions:
 
 jobs:
   build-and-release:
-    name: Build & Publish GitHub Release
+    name: Build APK & Publish Release
     runs-on: ubuntu-latest
 
     steps:
@@ -40,17 +42,27 @@ jobs:
         with:
           gradle-version: "9.3.1"
 
-      - name: Resolve release tag
+      - name: Resolve release metadata
         id: meta
         env:
           INPUT_TAG: ${{ inputs.tag_name }}
+          INPUT_PRERELEASE: ${{ inputs.prerelease }}
           REF_NAME: ${{ github.ref_name }}
+          REF_TYPE: ${{ github.ref_type }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$INPUT_TAG" ]; then
             echo "tag=$INPUT_TAG" >> "$GITHUB_OUTPUT"
-          else
+            echo "name=NOCTIS $INPUT_TAG" >> "$GITHUB_OUTPUT"
+            echo "prerelease=${INPUT_PRERELEASE:-false}" >> "$GITHUB_OUTPUT"
+          elif [ "$REF_TYPE" = "tag" ]; then
             echo "tag=$REF_NAME" >> "$GITHUB_OUTPUT"
+            echo "name=NOCTIS $REF_NAME" >> "$GITHUB_OUTPUT"
+            echo "prerelease=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=latest" >> "$GITHUB_OUTPUT"
+            echo "name=NOCTIS Latest Build" >> "$GITHUB_OUTPUT"
+            echo "prerelease=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Ensure debug keystore exists
@@ -80,15 +92,15 @@ jobs:
       - name: Run unit & Robolectric tests
         run: ${{ steps.gradle_cmd.outputs.cmd }} :app:testDebugUnitTest --stacktrace
 
-      - name: Build Debug APK
+      - name: Build installable APK (debug-signed)
         env:
           RELEASE_TAG: ${{ steps.meta.outputs.tag }}
         run: |
           mkdir -p release-artifacts
           ${{ steps.gradle_cmd.outputs.cmd }} :app:assembleDebug --stacktrace
-          cp app/build/outputs/apk/debug/app-debug.apk "release-artifacts/NOCTIS-${RELEASE_TAG}-debug.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "release-artifacts/NOCTIS-${RELEASE_TAG}.apk"
 
-      - name: Build Signed Release APK & AAB (when signing secrets are configured)
+      - name: Build Signed Release APK & AAB (optional, if signing secrets exist)
         id: signed_release
         env:
           RELEASE_TAG: ${{ steps.meta.outputs.tag }}
@@ -104,7 +116,7 @@ jobs:
             cp app/build/outputs/bundle/release/app-release.aab "release-artifacts/NOCTIS-${RELEASE_TAG}-release.aab"
             echo "signed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "Signing secrets not configured; publishing Debug APK only."
+            echo "Signing secrets not configured; publishing installable APK."
             echo "signed=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -118,11 +130,14 @@ jobs:
           name: NOCTIS-${{ steps.meta.outputs.tag }}
           path: release-artifacts/*
 
-      - name: Create GitHub Release
+      - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
-          name: "NOCTIS ${{ steps.meta.outputs.tag }}"
-          prerelease: ${{ inputs.prerelease || false }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ steps.meta.outputs.name }}
+          prerelease: ${{ steps.meta.outputs.prerelease == 'true' }}
           generate_release_notes: true
-          files: release-artifacts/*
+          files: |
+            release-artifacts/*.apk
+            release-artifacts/*.aab
