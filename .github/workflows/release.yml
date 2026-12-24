@@ -1,0 +1,128 @@
+name: Release NOCTIS
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+        type: string
+      prerelease:
+        description: "Mark as pre-release"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    name: Build & Publish GitHub Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Set up Gradle 9.3.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.3.1"
+
+      - name: Resolve release tag
+        id: meta
+        env:
+          INPUT_TAG: ${{ inputs.tag_name }}
+          REF_NAME: ${{ github.ref_name }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$INPUT_TAG" ]; then
+            echo "tag=$INPUT_TAG" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=$REF_NAME" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ensure debug keystore exists
+        run: |
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Choose Gradle command
+        id: gradle_cmd
+        run: |
+          if [ -f "./gradlew" ]; then
+            chmod +x ./gradlew
+            echo "cmd=./gradlew" >> "$GITHUB_OUTPUT"
+          else
+            echo "cmd=gradle" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run unit & Robolectric tests
+        run: ${{ steps.gradle_cmd.outputs.cmd }} :app:testDebugUnitTest --stacktrace
+
+      - name: Build Debug APK
+        env:
+          RELEASE_TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          mkdir -p release-artifacts
+          ${{ steps.gradle_cmd.outputs.cmd }} :app:assembleDebug --stacktrace
+          cp app/build/outputs/apk/debug/app-debug.apk "release-artifacts/NOCTIS-${RELEASE_TAG}-debug.apk"
+
+      - name: Build Signed Release APK & AAB (when signing secrets are configured)
+        id: signed_release
+        env:
+          RELEASE_TAG: ${{ steps.meta.outputs.tag }}
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$UPLOAD_KEYSTORE_BASE64" ] && [ -n "$STORE_PASSWORD" ] && [ -n "$KEY_PASSWORD" ]; then
+            echo "$UPLOAD_KEYSTORE_BASE64" | base64 --decode > my-upload-key.jks
+            export KEYSTORE_PATH="${PWD}/my-upload-key.jks"
+            ${{ steps.gradle_cmd.outputs.cmd }} :app:assembleRelease :app:bundleRelease --stacktrace
+            cp app/build/outputs/apk/release/app-release.apk "release-artifacts/NOCTIS-${RELEASE_TAG}-release.apk"
+            cp app/build/outputs/bundle/release/app-release.aab "release-artifacts/NOCTIS-${RELEASE_TAG}-release.aab"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Signing secrets not configured; publishing Debug APK only."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Remove temporary keystore
+        if: always()
+        run: rm -f my-upload-key.jks
+
+      - name: Upload workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: NOCTIS-${{ steps.meta.outputs.tag }}
+          path: release-artifacts/*
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: "NOCTIS ${{ steps.meta.outputs.tag }}"
+          prerelease: ${{ inputs.prerelease || false }}
+          generate_release_notes: true
+          files: release-artifacts/*
