@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="app_tagline">Optical Light</string>
+
+    <!-- Navigation -->
+    <string name="nav_torch">Torch</string>
+    <string name="nav_screen_light">Screen</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status & Controls -->
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_active_steady">Beam active</string>
+    <string name="status_active_sos">SOS signal active</string>
+    <string name="status_active_beacon">Beacon active</string>
+    <string name="status_unavailable">Flash unavailable</string>
+    <string name="status_camera_busy">Camera is in use by another app</string>
+    <string name="status_no_flash">This device has no hardware flash</string>
+    <string name="status_error_generic">Unable to toggle flash</string>
+    <string name="status_overheat_guard">Thermal protection: torch turned off</string>
+    <string name="cd_power_button_on">Turn off flashlight</string>
+    <string name="cd_power_button_off">Turn on flashlight</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Brightness / Power -->
+    <string name="label_intensity">Flash Output</string>
+    <string name="label_intensity_level">%1$d / %2$d</string>
+    <string name="label_intensity_percent">%1$d%%</string>
+    <string name="intensity_unsupported">Output strength control is not supported on this device (requires Android 13+ hardware support).</string>
+    <string name="label_mode">Mode</string>
+
+    <!-- Timer -->
+    <string name="label_timer">Timer</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_remaining">Auto-off in %1$s</string>
+    <string name="timer_minute_short">%1$d min</string>
+    <string name="timer_custom">Custom</string>
+    <string name="timer_cancel">Cancel</string>
+    <string name="timer_picker_title">Auto-Off Timer</string>
+    <string name="timer_custom_hint">Minutes (1–180)</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_finished">Timer completed — flashlight turned off</string>
+
+    <!-- Quick actions -->
+    <string name="action_screen_light">Screen Light</string>
+    <string name="action_modes">Modes</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Screen Light -->
+    <string name="screen_light_title">Screen Light</string>
+    <string name="screen_light_brightness">Window Brightness</string>
+    <string name="screen_light_temperature">Color Temperature</string>
+    <string name="screen_light_preset_white">White</string>
+    <string name="screen_light_preset_warm">Warm</string>
+    <string name="screen_light_preset_cool">Cool</string>
+    <string name="screen_light_preset_custom">Custom</string>
+    <string name="screen_light_custom_color">Light Hue</string>
+    <string name="screen_light_lock">Lock</string>
+    <string name="screen_light_locked_hint">Press and hold lock to unlock controls</string>
+    <string name="screen_light_unlock">Unlock</string>
+    <string name="screen_light_exit">Exit</string>
+    <string name="screen_light_fullscreen">Fullscreen</string>
+    <string name="screen_light_kelvin">%1$dK</string>
+    <string name="screen_light_hue">Hue</string>
+    <string name="screen_light_saturation">Saturation</string>
+    <string name="screen_light_color_hint">Brightness applies only to this app window</string>
+
+    <!-- Special Modes -->
+    <string name="modes_title">Special Modes</string>
+    <string name="mode_steady">Steady Light</string>
+    <string name="mode_steady_desc">Continuous smooth flashlight beam</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_sos_desc">International signal ··· −−− ···</string>
+    <string name="mode_beacon">Beacon</string>
+    <string name="mode_beacon_desc">Periodic pulses to mark your location</string>
+    <string name="mode_screen_light">Screen Light</string>
+    <string name="mode_screen_light_desc">Soft diffused illumination via display</string>
+    <string name="mode_timer">Timer</string>
+    <string name="mode_timer_desc">Automatic shutoff after a set interval</string>
+    <string name="beacon_interval_label">Beacon Interval</string>
+    <string name="beacon_interval_sec">%1$s s</string>
+    <string name="strobe_warning_title">Flashing Light Warning</string>
+    <string name="strobe_warning_body">Flashing lights may cause discomfort for people sensitive to light. Frequency is kept within a safe range and can be stopped immediately.</string>
+    <string name="strobe_warning_confirm">Activate</string>
+    <string name="strobe_warning_cancel">Cancel</string>
+    <string name="mode_stop">Stop</string>
+    <string name="mode_active_badge">Active</string>
+    <string name="mode_start_action">Start</string>
+    <string name="mode_safety_note">Flashing modes never start automatically when opening the app.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_section_appearance">APPEARANCE</string>
+    <string name="settings_section_controls">CONTROLS</string>
+    <string name="settings_section_info">INFORMATION</string>
+
+    <string name="setting_language">Language</string>
+    <string name="setting_language_system">System default</string>
+    <string name="setting_haptics">Haptic Feedback</string>
+    <string name="setting_haptics_desc">Tactile vibration when toggling</string>
+    <string name="setting_sound">Click Sounds</string>
+    <string name="setting_sound_desc">Subtle mechanical switch sound</string>
+    <string name="setting_launch_behavior">App Launch</string>
+    <string name="setting_launch_standby">Start in standby</string>
+    <string name="setting_launch_steady">Turn on steady beam</string>
+    <string name="setting_remember_mode">Remember Last Mode</string>
+    <string name="setting_remember_mode_desc">Restore selected mode (excluding flashing)</string>
+
+    <string name="setting_dark_theme">Dark Theme</string>
+    <string name="setting_dark_theme_desc">True OLED black #08090B</string>
+    <string name="setting_accent_tone">Interface Tint</string>
+    <string name="accent_silver">Silver</string>
+    <string name="accent_titanium">Titanium</string>
+    <string name="accent_warm_platinum">Warm Platinum</string>
+    <string name="setting_glow_intensity">Glow Intensity</string>
+    <string name="setting_animations">Animations</string>
+    <string name="setting_animations_desc">Smooth transitions and subtle ring breathing</string>
+    <string name="setting_surface_opacity">Surface Opacity</string>
+    <string name="setting_ui_scale">Interface Size</string>
+    <string name="scale_compact">Compact</string>
+    <string name="scale_standard">Standard</string>
+    <string name="scale_comfortable">Large</string>
+
+    <string name="setting_default_timer">Default Timer</string>
+    <string name="setting_background_behavior">When Minimized</string>
+    <string name="bg_keep_on">Keep torch on</string>
+    <string name="bg_turn_off">Turn torch off</string>
+    <string name="setting_quick_tile">Quick Settings Tile</string>
+    <string name="setting_quick_tile_desc">Add NOCTIS toggle to system shade</string>
+    <string name="setting_quick_tile_added">Add request sent to system</string>
+    <string name="setting_quick_tile_manual">Open Quick Settings, tap Edit, and drag NOCTIS into your tiles.</string>
+    <string name="setting_widgets">Home Screen Widgets</string>
+    <string name="setting_widgets_desc">2×2 and 4×2 widgets available</string>
+    <string name="setting_widgets_hint">Long-press home screen → Widgets → NOCTIS (2×2 or 4×2).</string>
+    <string name="setting_widget_pin_compact">Add 2×2</string>
+    <string name="setting_widget_pin_wide">Add 4×2</string>
+    <string name="setting_widget_pin_unsupported">Pinning is not supported by your launcher. Please add the widget manually.</string>
+
+    <string name="setting_version">App Version</string>
+    <string name="setting_about">About NOCTIS</string>
+    <string name="setting_about_body">NOCTIS is a minimalist optical flashlight with zero ads, zero trackers, no account, and no internet access. All preferences stay locally on your device.</string>
+    <string name="setting_privacy">Privacy Policy</string>
+    <string name="setting_privacy_body">NOCTIS does not collect location, contacts, photos, usage history, or personal data. The app works completely offline and never sends data to any server.</string>
+    <string name="setting_permissions">Permissions</string>
+    <string name="setting_permissions_body">• VIBRATE — subtle tactile feedback on button press.\n\nCAMERA, location, storage, and internet permissions are NOT requested. The torch is controlled directly via Android CameraManager.</string>
+    <string name="action_ok">Got it</string>
+
+    <!-- Widgets & Tile -->
+    <string name="widget_compact_label">NOCTIS 2×2</string>
+    <string name="widget_wide_label">NOCTIS 4×2</string>
+    <string name="widget_status_on">LIGHT ON</string>
+    <string name="widget_status_off">READY</string>
+    <string name="widget_screen_short">Screen</string>
+    <string name="widget_timer_short">5 min</string>
+    <string name="tile_subtitle_on">On</string>
+    <string name="tile_subtitle_off">Off</string>
+    <string name="tile_subtitle_unavailable">Unavailable</string>
+
+    <!-- Protection & Errors -->
+    <string name="safety_cooldown_hint">Extended torch usage is guarded by device thermal protection.</string>
+    <string name="open_app_short">Open</string>
+</resources>

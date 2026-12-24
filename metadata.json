@@ -1,0 +1,6 @@
+{
+  "name": "NOCTIS",
+  "description": "Премиальный минималистичный фонарик для Android с управлением мощностью вспышки, экранным освещением, SOS/маяком, таймером, виджетами и плиткой быстрых настроек.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

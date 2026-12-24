@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="app_tagline">Światło optyczne</string>
+
+    <string name="nav_torch">Latarka</string>
+    <string name="nav_screen_light">Ekran</string>
+    <string name="nav_modes">Tryby</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <string name="state_on">WŁ</string>
+    <string name="state_off">WYŁ</string>
+    <string name="status_ready">Gotowa</string>
+    <string name="status_active_steady">Światło aktywne</string>
+    <string name="status_active_sos">Sygnał SOS aktywny</string>
+    <string name="status_active_beacon">Sygnalizator aktywny</string>
+    <string name="status_unavailable">Lampa niedostępna</string>
+    <string name="status_camera_busy">Aparat jest używany przez inną aplikację</string>
+    <string name="status_no_flash">Urządzenie nie ma lampy błyskowej</string>
+    <string name="status_error_generic">Nie udało się przełączyć lampy</string>
+    <string name="status_overheat_guard">Ochrona termiczna: latarka wyłączona</string>
+    <string name="cd_power_button_on">Wyłącz latarkę</string>
+    <string name="cd_power_button_off">Włącz latarkę</string>
+    <string name="cd_settings">Otwórz ustawienia</string>
+    <string name="cd_back">Wstecz</string>
+    <string name="cd_close">Zamknij</string>
+
+    <string name="label_intensity">Moc lampy</string>
+    <string name="label_intensity_level">%1$d / %2$d</string>
+    <string name="label_intensity_percent">%1$d%%</string>
+    <string name="intensity_unsupported">Regulacja mocy nie jest obsługiwana na tym urządzeniu (wymaga Android 13+ i wsparcia sprzętowego).</string>
+    <string name="label_mode">Tryb</string>
+
+    <string name="label_timer">Minutnik</string>
+    <string name="timer_off">Wył</string>
+    <string name="timer_remaining">Auto-wyłączenie za %1$s</string>
+    <string name="timer_minute_short">%1$d min</string>
+    <string name="timer_custom">Własny</string>
+    <string name="timer_cancel">Anuluj</string>
+    <string name="timer_picker_title">Minutnik wyłączenia</string>
+    <string name="timer_custom_hint">Minuty (1–180)</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_finished">Minutnik zakończony — latarka wyłączona</string>
+
+    <string name="action_screen_light">Światło ekranu</string>
+    <string name="action_modes">Tryby</string>
+    <string name="action_settings">Ustawienia</string>
+
+    <string name="screen_light_title">Światło ekranu</string>
+    <string name="screen_light_brightness">Jasność okna</string>
+    <string name="screen_light_temperature">Temperatura barwowa</string>
+    <string name="screen_light_preset_white">Biały</string>
+    <string name="screen_light_preset_warm">Ciepły</string>
+    <string name="screen_light_preset_cool">Zimny</string>
+    <string name="screen_light_preset_custom">Własny</string>
+    <string name="screen_light_custom_color">Odcień światła</string>
+    <string name="screen_light_lock">Blokada</string>
+    <string name="screen_light_locked_hint">Przytrzymaj kłódkę, aby odblokować</string>
+    <string name="screen_light_unlock">Odblokuj</string>
+    <string name="screen_light_exit">Wyjdź</string>
+    <string name="screen_light_fullscreen">Pełny ekran</string>
+    <string name="screen_light_kelvin">%1$dK</string>
+    <string name="screen_light_hue">Barwa</string>
+    <string name="screen_light_saturation">Nasycenie</string>
+    <string name="screen_light_color_hint">Jasność dotyczy tylko okna aplikacji</string>
+
+    <string name="modes_title">Tryby specjalne</string>
+    <string name="mode_steady">Światło ciągłe</string>
+    <string name="mode_steady_desc">Równy, ciągły strumień światła</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_sos_desc">Międzynarodowy sygnał ··· −−− ···</string>
+    <string name="mode_beacon">Sygnalizator</string>
+    <string name="mode_beacon_desc">Okresowe impulsy świetlne</string>
+    <string name="mode_screen_light">Światło ekranu</string>
+    <string name="mode_screen_light_desc">Miękkie światło rozproszone z ekranu</string>
+    <string name="mode_timer">Minutnik</string>
+    <string name="mode_timer_desc">Automatyczne wyłączenie po zadanym czasie</string>
+    <string name="beacon_interval_label">Interwał</string>
+    <string name="beacon_interval_sec">%1$s s</string>
+    <string name="strobe_warning_title">Ostrzeżenie o migającym świetle</string>
+    <string name="strobe_warning_body">Migające światło może powodować dyskomfort u osób wrażliwych. Częstotliwość jest ograniczona do bezpiecznego zakresu.</string>
+    <string name="strobe_warning_confirm">Włącz</string>
+    <string name="strobe_warning_cancel">Anuluj</string>
+    <string name="mode_stop">Zatrzymaj</string>
+    <string name="mode_active_badge">Aktywny</string>
+    <string name="mode_start_action">Uruchom</string>
+    <string name="mode_safety_note">Tryby migające nigdy nie uruchamiają się automatycznie.</string>
+
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_section_general">OGÓLNE</string>
+    <string name="settings_section_appearance">WYGLĄD</string>
+    <string name="settings_section_controls">STEROWANIE</string>
+    <string name="settings_section_info">INFORMACJE</string>
+
+    <string name="setting_language">Język</string>
+    <string name="setting_language_system">Systemowy</string>
+    <string name="setting_haptics">Wibracje</string>
+    <string name="setting_haptics_desc">Delikatna odpowiedź dotykowa</string>
+    <string name="setting_sound">Dźwięki kliknięć</string>
+    <string name="setting_sound_desc">Cichy dźwięk przełącznika</string>
+    <string name="setting_launch_behavior">Start aplikacji</string>
+    <string name="setting_launch_standby">Tryb gotowości</string>
+    <string name="setting_launch_steady">Włącz światło ciągłe</string>
+    <string name="setting_remember_mode">Zapamiętaj ostatni tryb</string>
+    <string name="setting_remember_mode_desc">Przywracaj ostatni tryb (poza migającymi)</string>
+
+    <string name="setting_dark_theme">Ciemny motyw</string>
+    <string name="setting_dark_theme_desc">Prawdziwa czerń OLED #08090B</string>
+    <string name="setting_accent_tone">Odcień interfejsu</string>
+    <string name="accent_silver">Srebro</string>
+    <string name="accent_titanium">Tytan</string>
+    <string name="accent_warm_platinum">Ciepła platyna</string>
+    <string name="setting_glow_intensity">Intensywność poświaty</string>
+    <string name="setting_animations">Animacje</string>
+    <string name="setting_animations_desc">Płynne przejścia i animacja pierścienia</string>
+    <string name="setting_surface_opacity">Przezroczystość paneli</string>
+    <string name="setting_ui_scale">Rozmiar interfejsu</string>
+    <string name="scale_compact">Kompaktowy</string>
+    <string name="scale_standard">Standardowy</string>
+    <string name="scale_comfortable">Duży</string>
+
+    <string name="setting_default_timer">Domyślny minutnik</string>
+    <string name="setting_background_behavior">Po zminimalizowaniu</string>
+    <string name="bg_keep_on">Zostaw włączoną</string>
+    <string name="bg_turn_off">Wyłącz latarkę</string>
+    <string name="setting_quick_tile">Kafelek szybkich ustawień</string>
+    <string name="setting_quick_tile_desc">Dodaj NOCTIS do panelu systemowego</string>
+    <string name="setting_quick_tile_added">Prośba wysłana do systemu</string>
+    <string name="setting_quick_tile_manual">Otwórz szybkie ustawienia, kliknij Edytuj i przeciągnij NOCTIS.</string>
+    <string name="setting_widgets">Widżety ekranu głównego</string>
+    <string name="setting_widgets_desc">Dostępne rozmiary 2×2 i 4×2</string>
+    <string name="setting_widgets_hint">Przytrzymaj ekran → Widżety → NOCTIS (2×2 lub 4×2).</string>
+    <string name="setting_widget_pin_compact">Dodaj 2×2</string>
+    <string name="setting_widget_pin_wide">Dodaj 4×2</string>
+    <string name="setting_widget_pin_unsupported">Launcher nie obsługuje przypinania. Dodaj widżet ręcznie.</string>
+
+    <string name="setting_version">Wersja aplikacji</string>
+    <string name="setting_about">O aplikacji NOCTIS</string>
+    <string name="setting_about_body">NOCTIS to minimalistyczna latarka bez reklam, trackerów, konta i dostępu do internetu. Dane zapisywane są wyłącznie lokalnie.</string>
+    <string name="setting_privacy">Polityka prywatności</string>
+    <string name="setting_privacy_body">NOCTIS nie zbiera lokalizacji, kontaktów, zdjęć ani danych osobowych. Aplikacja działa w pełni offline.</string>
+    <string name="setting_permissions">Uprawnienia</string>
+    <string name="setting_permissions_body">• VIBRATE — delikatna wibracja przy kliknięciu.\n\nUprawnienia CAMERA, lokalizacji, pamięci i internetu NIE są wymagane.</string>
+    <string name="action_ok">Rozumiem</string>
+
+    <string name="widget_compact_label">NOCTIS 2×2</string>
+    <string name="widget_wide_label">NOCTIS 4×2</string>
+    <string name="widget_status_on">ŚWIATŁO WŁ</string>
+    <string name="widget_status_off">GOTOWA</string>
+    <string name="widget_screen_short">Ekran</string>
+    <string name="widget_timer_short">5 min</string>
+    <string name="tile_subtitle_on">Włączona</string>
+    <string name="tile_subtitle_off">Wyłączona</string>
+    <string name="tile_subtitle_unavailable">Niedostępna</string>
+
+    <string name="safety_cooldown_hint">Długotrwała praca lampy jest chroniona termicznie przez system.</string>
+    <string name="open_app_short">Otwórz</string>
+</resources>

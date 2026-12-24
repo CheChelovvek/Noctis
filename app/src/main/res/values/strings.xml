@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="app_tagline">Оптический свет</string>
+
+    <!-- Navigation -->
+    <string name="nav_torch">Фонарик</string>
+    <string name="nav_screen_light">Экран</string>
+    <string name="nav_modes">Режимы</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Status & Controls -->
+    <string name="state_on">ВКЛ</string>
+    <string name="state_off">ВЫКЛ</string>
+    <string name="status_ready">Готов к работе</string>
+    <string name="status_active_steady">Луч активен</string>
+    <string name="status_active_sos">Сигнал SOS активен</string>
+    <string name="status_active_beacon">Маяк активен</string>
+    <string name="status_unavailable">Вспышка недоступна</string>
+    <string name="status_camera_busy">Камера занята другим приложением</string>
+    <string name="status_no_flash">На устройстве нет аппаратной вспышки</string>
+    <string name="status_error_generic">Не удалось переключить вспышку</string>
+    <string name="status_overheat_guard">Защита от перегрева: вспышка выключена</string>
+    <string name="cd_power_button_on">Выключить фонарик</string>
+    <string name="cd_power_button_off">Включить фонарик</string>
+    <string name="cd_settings">Открыть настройки</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_close">Закрыть</string>
+
+    <!-- Brightness / Power -->
+    <string name="label_intensity">Мощность вспышки</string>
+    <string name="label_intensity_level">%1$d / %2$d</string>
+    <string name="label_intensity_percent">%1$d%%</string>
+    <string name="intensity_unsupported">Регулировка мощности не поддерживается на этом устройстве (требуется Android 13+ и аппаратная поддержка).</string>
+    <string name="label_mode">Режим</string>
+
+    <!-- Timer -->
+    <string name="label_timer">Таймер</string>
+    <string name="timer_off">Выкл</string>
+    <string name="timer_remaining">Автовыключение через %1$s</string>
+    <string name="timer_minute_short">%1$d мин</string>
+    <string name="timer_custom">Своё время</string>
+    <string name="timer_cancel">Отменить</string>
+    <string name="timer_picker_title">Таймер выключения</string>
+    <string name="timer_custom_hint">Минуты (1–180)</string>
+    <string name="timer_start">Запустить</string>
+    <string name="timer_finished">Таймер завершён — фонарик выключен</string>
+
+    <!-- Quick actions -->
+    <string name="action_screen_light">Экранный свет</string>
+    <string name="action_modes">Режимы</string>
+    <string name="action_settings">Настройки</string>
+
+    <!-- Screen Light -->
+    <string name="screen_light_title">Экранный свет</string>
+    <string name="screen_light_brightness">Яркость окна</string>
+    <string name="screen_light_temperature">Температура света</string>
+    <string name="screen_light_preset_white">Белый</string>
+    <string name="screen_light_preset_warm">Тёплый</string>
+    <string name="screen_light_preset_cool">Холодный</string>
+    <string name="screen_light_preset_custom">Свой цвет</string>
+    <string name="screen_light_custom_color">Оттенок света</string>
+    <string name="screen_light_lock">Блокировка</string>
+    <string name="screen_light_locked_hint">Нажмите и удерживайте замок для разблокировки</string>
+    <string name="screen_light_unlock">Разблокировать</string>
+    <string name="screen_light_exit">Выход</string>
+    <string name="screen_light_fullscreen">Полный экран</string>
+    <string name="screen_light_kelvin">%1$dK</string>
+    <string name="screen_light_hue">Тон</string>
+    <string name="screen_light_saturation">Насыщенность</string>
+    <string name="screen_light_color_hint">Яркость меняется только для окна приложения</string>
+
+    <!-- Special Modes -->
+    <string name="modes_title">Специальные режимы</string>
+    <string name="mode_steady">Постоянный свет</string>
+    <string name="mode_steady_desc">Ровный непрерывный луч вспышки</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_sos_desc">Международный сигнал ··· −−− ···</string>
+    <string name="mode_beacon">Маяк</string>
+    <string name="mode_beacon_desc">Периодические импульсы для обозначения позиции</string>
+    <string name="mode_screen_light">Экранный свет</string>
+    <string name="mode_screen_light_desc">Мягкий рассеянный источник через дисплей</string>
+    <string name="mode_timer">Таймер</string>
+    <string name="mode_timer_desc">Автоматическое выключение через заданный интервал</string>
+    <string name="beacon_interval_label">Интервал маяка</string>
+    <string name="beacon_interval_sec">%1$s с</string>
+    <string name="strobe_warning_title">Предупреждение о мигающем свете</string>
+    <string name="strobe_warning_body">Мигающие световые сигналы могут вызывать дискомфорт у людей с фоточувствительностью. Частота ограничена безопасным диапазоном. Режим можно мгновенно остановить.</string>
+    <string name="strobe_warning_confirm">Включить</string>
+    <string name="strobe_warning_cancel">Отмена</string>
+    <string name="mode_stop">Остановить</string>
+    <string name="mode_active_badge">Активен</string>
+    <string name="mode_start_action">Запустить</string>
+    <string name="mode_safety_note">Мигающие режимы никогда не запускаются автоматически при открытии приложения.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_general">ОБЩИЕ</string>
+    <string name="settings_section_appearance">ВНЕШНИЙ ВИД</string>
+    <string name="settings_section_controls">УПРАВЛЕНИЕ</string>
+    <string name="settings_section_info">ИНФОРМАЦИЯ</string>
+
+    <string name="setting_language">Язык</string>
+    <string name="setting_language_system">Системный</string>
+    <string name="setting_haptics">Тактильная отдача</string>
+    <string name="setting_haptics_desc">Виброотклик при переключении</string>
+    <string name="setting_sound">Звуки нажатий</string>
+    <string name="setting_sound_desc">Лёгкий щелчок клавиши</string>
+    <string name="setting_launch_behavior">Запуск приложения</string>
+    <string name="setting_launch_standby">В режиме ожидания</string>
+    <string name="setting_launch_steady">Включать постоянный свет</string>
+    <string name="setting_remember_mode">Сохранять последний режим</string>
+    <string name="setting_remember_mode_desc">Восстанавливать выбранный режим (кроме мигающих)</string>
+
+    <string name="setting_dark_theme">Тёмная тема</string>
+    <string name="setting_dark_theme_desc">Чистый OLED-чёрный #08090B</string>
+    <string name="setting_accent_tone">Оттенок интерфейса</string>
+    <string name="accent_silver">Серебро</string>
+    <string name="accent_titanium">Титан</string>
+    <string name="accent_warm_platinum">Тёплая платина</string>
+    <string name="setting_glow_intensity">Интенсивность свечения</string>
+    <string name="setting_animations">Анимации</string>
+    <string name="setting_animations_desc">Плавные переходы и декоративное дыхание кольца</string>
+    <string name="setting_surface_opacity">Прозрачность элементов</string>
+    <string name="setting_ui_scale">Размер интерфейса</string>
+    <string name="scale_compact">Компактный</string>
+    <string name="scale_standard">Стандартный</string>
+    <string name="scale_comfortable">Крупный</string>
+
+    <string name="setting_default_timer">Таймер по умолчанию</string>
+    <string name="setting_background_behavior">При сворачивании</string>
+    <string name="bg_keep_on">Оставлять включённым</string>
+    <string name="bg_turn_off">Выключать фонарик</string>
+    <string name="setting_quick_tile">Плитка быстрых настроек</string>
+    <string name="setting_quick_tile_desc">Добавить переключатель NOCTIS в шторку</string>
+    <string name="setting_quick_tile_added">Запрос на добавление отправлен системе</string>
+    <string name="setting_quick_tile_manual">Откройте панель быстрых настроек, нажмите «Изменить» и перетащите NOCTIS.</string>
+    <string name="setting_widgets">Виджеты на рабочий стол</string>
+    <string name="setting_widgets_desc">Доступны виджеты 2×2 и 4×2</string>
+    <string name="setting_widgets_hint">Удерживайте рабочий стол → Виджеты → NOCTIS (2×2 или 4×2).</string>
+    <string name="setting_widget_pin_compact">Добавить 2×2</string>
+    <string name="setting_widget_pin_wide">Добавить 4×2</string>
+    <string name="setting_widget_pin_unsupported">Закрепление не поддерживается вашим лаунчером. Добавьте виджет вручную.</string>
+
+    <string name="setting_version">Версия приложения</string>
+    <string name="setting_about">О приложении NOCTIS</string>
+    <string name="setting_about_body">NOCTIS — минималистичный оптический фонарик без рекламы, трекеров, аккаунтов и интернета. Все настройки хранятся только локально на вашем устройстве.</string>
+    <string name="setting_privacy">Политика конфиденциальности</string>
+    <string name="setting_privacy_body">NOCTIS не собирает геолокацию, контакты, фотографии, историю использования или личные данные. Приложение работает полностью офлайн и не отправляет никакой информации на серверы.</string>
+    <string name="setting_permissions">Список разрешений</string>
+    <string name="setting_permissions_body">• VIBRATE — тактильный отклик при нажатии кнопок.\n\nРазрешение на камеру (CAMERA), геолокацию, память и интернет НЕ запрашиваются. Вспышка управляется напрямую через Android CameraManager.</string>
+    <string name="action_ok">Понятно</string>
+
+    <!-- Widgets & Tile -->
+    <string name="widget_compact_label">NOCTIS 2×2</string>
+    <string name="widget_wide_label">NOCTIS 4×2</string>
+    <string name="widget_status_on">СВЕТ ВКЛ</string>
+    <string name="widget_status_off">ГОТОВ</string>
+    <string name="widget_screen_short">Экран</string>
+    <string name="widget_timer_short">5 мин</string>
+    <string name="tile_subtitle_on">Включён</string>
+    <string name="tile_subtitle_off">Выключен</string>
+    <string name="tile_subtitle_unavailable">Недоступен</string>
+
+    <!-- Protection & Errors -->
+    <string name="safety_cooldown_hint">Длительная работа вспышки автоматически ограничивается защитой устройства.</string>
+    <string name="open_app_short">Открыть</string>
+</resources>

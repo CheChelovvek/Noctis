@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="noctis_bg_primary">#FF08090B</color>
+    <color name="noctis_bg_secondary">#FF101216</color>
+    <color name="noctis_surface">#FF171A1F</color>
+    <color name="noctis_surface_elevated">#FF20242A</color>
+    <color name="noctis_text_primary">#FFF2F3F5</color>
+    <color name="noctis_text_secondary">#FF858A93</color>
+    <color name="noctis_silver">#FFD1D5DB</color>
+    <color name="noctis_silver_bright">#FFFFFFFF</color>
+    <color name="noctis_border">#FF2B3038</color>
+    <color name="noctis_accent_warm">#FFE8C39E</color>
+    <color name="noctis_warning">#FFE5A855</color>
+</resources>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="app_tagline">Оптичне світло</string>
+
+    <string name="nav_torch">Ліхтарик</string>
+    <string name="nav_screen_light">Екран</string>
+    <string name="nav_modes">Режими</string>
+    <string name="nav_settings">Параметри</string>
+
+    <string name="state_on">УВІМК</string>
+    <string name="state_off">ВИМК</string>
+    <string name="status_ready">Готовий</string>
+    <string name="status_active_steady">Промінь активний</string>
+    <string name="status_active_sos">Сигнал SOS активний</string>
+    <string name="status_active_beacon">Маяк активний</string>
+    <string name="status_unavailable">Спалах недоступний</string>
+    <string name="status_camera_busy">Камера зайнята іншим додатком</string>
+    <string name="status_no_flash">На пристрої немає апаратного спалаху</string>
+    <string name="status_error_generic">Не вдалося перемкнути спалах</string>
+    <string name="status_overheat_guard">Захист від перегріву: ліхтарик вимкнено</string>
+    <string name="cd_power_button_on">Вимкнути ліхтарик</string>
+    <string name="cd_power_button_off">Увімкнути ліхтарик</string>
+    <string name="cd_settings">Відкрити налаштування</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_close">Закрити</string>
+
+    <string name="label_intensity">Потужність спалаху</string>
+    <string name="label_intensity_level">%1$d / %2$d</string>
+    <string name="label_intensity_percent">%1$d%%</string>
+    <string name="intensity_unsupported">Регулювання потужності не підтримується на цьому пристрої (потрібен Android 13+).</string>
+    <string name="label_mode">Режим</string>
+
+    <string name="label_timer">Таймер</string>
+    <string name="timer_off">Вимк</string>
+    <string name="timer_remaining">Автовимкнення через %1$s</string>
+    <string name="timer_minute_short">%1$d хв</string>
+    <string name="timer_custom">Свій час</string>
+    <string name="timer_cancel">Скасувати</string>
+    <string name="timer_picker_title">Таймер вимкнення</string>
+    <string name="timer_custom_hint">Хвилини (1–180)</string>
+    <string name="timer_start">Запустити</string>
+    <string name="timer_finished">Таймер завершено — ліхтарик вимкнено</string>
+
+    <string name="action_screen_light">Екранне світло</string>
+    <string name="action_modes">Режими</string>
+    <string name="action_settings">Параметри</string>
+
+    <string name="screen_light_title">Екранне світло</string>
+    <string name="screen_light_brightness">Яскравість вікна</string>
+    <string name="screen_light_temperature">Температура світла</string>
+    <string name="screen_light_preset_white">Білий</string>
+    <string name="screen_light_preset_warm">Теплий</string>
+    <string name="screen_light_preset_cool">Холодний</string>
+    <string name="screen_light_preset_custom">Свій колір</string>
+    <string name="screen_light_custom_color">Відтінок світла</string>
+    <string name="screen_light_lock">Блокування</string>
+    <string name="screen_light_locked_hint">Натисніть і утримуйте замок для розблокування</string>
+    <string name="screen_light_unlock">Розблокувати</string>
+    <string name="screen_light_exit">Вихід</string>
+    <string name="screen_light_fullscreen">Повний екран</string>
+    <string name="screen_light_kelvin">%1$dK</string>
+    <string name="screen_light_hue">Тон</string>
+    <string name="screen_light_saturation">Насиченість</string>
+    <string name="screen_light_color_hint">Яскравість змінюється лише для вікна додатка</string>
+
+    <string name="modes_title">Спеціальні режими</string>
+    <string name="mode_steady">Постійне світло</string>
+    <string name="mode_steady_desc">Рівний безперервний промінь спалаху</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_sos_desc">Міжнародний сигнал ··· −−− ···</string>
+    <string name="mode_beacon">Маяк</string>
+    <string name="mode_beacon_desc">Періодичні імпульси для позначення позиції</string>
+    <string name="mode_screen_light">Екранне світло</string>
+    <string name="mode_screen_light_desc">М\'яке розсіяне джерело через дисплей</string>
+    <string name="mode_timer">Таймер</string>
+    <string name="mode_timer_desc">Автоматичне вимкнення через заданий час</string>
+    <string name="beacon_interval_label">Інтервал</string>
+    <string name="beacon_interval_sec">%1$s с</string>
+    <string name="strobe_warning_title">Попередження про миготіння</string>
+    <string name="strobe_warning_body">Миготливе світло може викликати дискомфорт у людей із фоточутливістю. Частота безпечна і зупиняється миттєво.</string>
+    <string name="strobe_warning_confirm">Увімкнути</string>
+    <string name="strobe_warning_cancel">Скасувати</string>
+    <string name="mode_stop">Зупинити</string>
+    <string name="mode_active_badge">Активний</string>
+    <string name="mode_start_action">Запустити</string>
+    <string name="mode_safety_note">Миготливі режими ніколи не запускаються автоматично.</string>
+
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_section_general">ЗАГАЛЬНІ</string>
+    <string name="settings_section_appearance">ЗОВНІШНІЙ ВИГЛЯД</string>
+    <string name="settings_section_controls">КЕРУВАННЯ</string>
+    <string name="settings_section_info">ІНФОРМАЦІЯ</string>
+
+    <string name="setting_language">Мова</string>
+    <string name="setting_language_system">Системна</string>
+    <string name="setting_haptics">Тактильний відгук</string>
+    <string name="setting_haptics_desc">Вібрація при перемиканні</string>
+    <string name="setting_sound">Звуки натискань</string>
+    <string name="setting_sound_desc">Легкий звук клавіші</string>
+    <string name="setting_launch_behavior">Запуск додатка</string>
+    <string name="setting_launch_standby">У режимі очікування</string>
+    <string name="setting_launch_steady">Вмикати постійне світло</string>
+    <string name="setting_remember_mode">Зберігати останній режим</string>
+    <string name="setting_remember_mode_desc">Відновлювати режим (крім миготливих)</string>
+
+    <string name="setting_dark_theme">Темна тема</string>
+    <string name="setting_dark_theme_desc">Чистий OLED-чорний #08090B</string>
+    <string name="setting_accent_tone">Відтінок інтерфейсу</string>
+    <string name="accent_silver">Срібло</string>
+    <string name="accent_titanium">Титан</string>
+    <string name="accent_warm_platinum">Тепла платина</string>
+    <string name="setting_glow_intensity">Інтенсивність світіння</string>
+    <string name="setting_animations">Анімації</string>
+    <string name="setting_animations_desc">Плавні переходи та дихання кільця</string>
+    <string name="setting_surface_opacity">Прозорість елементів</string>
+    <string name="setting_ui_scale">Розмір інтерфейсу</string>
+    <string name="scale_compact">Компактний</string>
+    <string name="scale_standard">Стандартний</string>
+    <string name="scale_comfortable">Великий</string>
+
+    <string name="setting_default_timer">Таймер за замовчуванням</string>
+    <string name="setting_background_behavior">При згортанні</string>
+    <string name="bg_keep_on">Залишати увімкненим</string>
+    <string name="bg_turn_off">Вимикати ліхтарик</string>
+    <string name="setting_quick_tile">Плитка швидких налаштувань</string>
+    <string name="setting_quick_tile_desc">Додати NOCTIS у шторку системи</string>
+    <string name="setting_quick_tile_added">Запит надіслано системі</string>
+    <string name="setting_quick_tile_manual">Відкрийте швидкі налаштування, натисніть «Змінити» та перетягніть NOCTIS.</string>
+    <string name="setting_widgets">Віджети робочого столу</string>
+    <string name="setting_widgets_desc">Доступні віджети 2×2 та 4×2</string>
+    <string name="setting_widgets_hint">Утримуйте робочий стіл → Віджети → NOCTIS.</string>
+    <string name="setting_widget_pin_compact">Додати 2×2</string>
+    <string name="setting_widget_pin_wide">Додати 4×2</string>
+    <string name="setting_widget_pin_unsupported">Закріплення не підтримується вашим лаунчером.</string>
+
+    <string name="setting_version">Версія додатка</string>
+    <string name="setting_about">Про NOCTIS</string>
+    <string name="setting_about_body">NOCTIS — мінімалістичний ліхтарик без реклами, трекерів, акаунтів та інтернету.</string>
+    <string name="setting_privacy">Політика конфіденційності</string>
+    <string name="setting_privacy_body">NOCTIS не збирає геолокацію, контакти, фото чи особисті дані. Робота повністю офлайн.</string>
+    <string name="setting_permissions">Список дозволів</string>
+    <string name="setting_permissions_body">• VIBRATE — тактильний відгук при натисканні.\n\nCAMERA, геолокація, пам\'ять та інтернет НЕ запитуються.</string>
+    <string name="action_ok">Зрозуміло</string>
+
+    <string name="widget_compact_label">NOCTIS 2×2</string>
+    <string name="widget_wide_label">NOCTIS 4×2</string>
+    <string name="widget_status_on">СВІТЛО УВІМК</string>
+    <string name="widget_status_off">ГОТОВИЙ</string>
+    <string name="widget_screen_short">Екран</string>
+    <string name="widget_timer_short">5 хв</string>
+    <string name="tile_subtitle_on">Увімкнено</string>
+    <string name="tile_subtitle_off">Вимкнено</string>
+    <string name="tile_subtitle_unavailable">Недоступний</string>
+
+    <string name="safety_cooldown_hint">Тривала робота обмежується захистом пристрою від перегріву.</string>
+    <string name="open_app_short">Відкрити</string>
+</resources>

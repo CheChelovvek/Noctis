@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Only tactile feedback permission; torch control via CameraManager needs NO CAMERA permission -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false" />
+
+    <application
+        android:name=".NoctisApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Quick Settings Tile -->
+        <service
+            android:name=".services.NoctisTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_noctis_tile"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+
+        <!-- Broadcast receiver for widget clicks and timer auto-off alarms -->
+        <receiver
+            android:name=".services.TorchActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.aistudio.noctis.action.TOGGLE_TORCH" />
+                <action android:name="com.aistudio.noctis.action.TURN_OFF_TORCH" />
+                <action android:name="com.aistudio.noctis.action.TIMER_EXPIRED" />
+                <action android:name="com.aistudio.noctis.action.START_QUICK_TIMER" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Home Screen Widget 2x2 -->
+        <receiver
+            android:name=".widgets.NoctisCompactWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_compact_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_noctis_compact_info" />
+        </receiver>
+
+        <!-- Home Screen Widget 4x2 -->
+        <receiver
+            android:name=".widgets.NoctisWideWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_wide_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_noctis_wide_info" />
+        </receiver>
+
+    </application>
+
+</manifest>
